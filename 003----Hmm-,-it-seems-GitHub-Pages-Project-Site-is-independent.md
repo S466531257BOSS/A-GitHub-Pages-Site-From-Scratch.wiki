@@ -1,0 +1,3 @@
+So it seems for now that GitHub-Pages-Project-Sites ( created by announcing a ' gh-pages '-branch besides the master-brach of this new project ) is accepted and does not interfere with this wiki ...
+
+Next Step is to use the option of ' Make gh-pages the default-branch ' for this projects GitHub-Pages-Site ( as given in the tutorial on pages.github.com )
